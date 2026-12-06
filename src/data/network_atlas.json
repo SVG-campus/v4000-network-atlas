@@ -23,31 +23,31 @@
       },
       {
         "rank": 3,
-        "school": "Brown University (Resumed Undergraduate Education — RUE, A.B. Track)",
-        "aid_guarantee": "Full 100% of demonstrated need met with NO LOANS for RUE applicants who request aid at admission (built for 6+ yr break from HS; you graduated 2015 -> 11 yrs!). Crucially, Brown RUE evaluates holistically WITHOUT rigid Calc II or lab-science cutoffs for A.B. Economics!",
-        "why_best_full_ride": "Eligible right now with Campus Inc. AABA (Calc I + Stats + Micro/Macro + Applied Entrepreneurship)! Avoid Sc.B. (which wants 2+ lab sciences & STEM-prof LOR) and apply A.B. Economics / Applied Math-Econ using Brown's Open Curriculum to take Calc II/III, Analysis, PhD Econ & BioE prereqs.",
-        "deferral_compatibility": "High non-traditional flexibility; strong SIEPR/Fed & Brown Brain Science pipeline."
-      },
-      {
-        "rank": 4,
         "school": "Cornell University (Dyson / Arts & Sciences)",
         "aid_guarantee": "Need-blind domestic transfer, 100% of demonstrated need met (zero-loan packages for lower-income brackets)",
-        "why_best_full_ride": "Up to 60 transfer credits (2.5-yr schedule), 8 pre-approved ECON 6000 PhD courses toward B.A., Francesca Molinari / Jorg Stoye / Kaushik Basu + Einaudi Migrations Scholars.",
+        "why_best_full_ride": "Up to 60 transfer credits (2.5-yr schedule), 8 pre-approved ECON 6000 PhD courses toward B.A., Francesca Molinari / Jorg Stoye / Kaushik Basu + Einaudi Migrations Scholars; Campus AABA (Calc I + Stats + Micro/Macro) explicitly satisfies Dyson prerequisites.",
         "deferral_compatibility": "Permits gap/deferral petitions for SV Academy SDR."
       },
       {
-        "rank": 5,
+        "rank": 4,
         "school": "Columbia University (School of General Studies — IF AIDED / BRIDGED)",
         "aid_guarantee": "Needs GS Institutional Aid + Pell + Outside Scholarships (Jack Kent Cooke Transfer / Soros / Point / employer) OR 2-semester SV Academy SDR savings bridge.",
         "why_best_full_ride": "If net cost hits ~$0-$10k/yr (or covered cleanly by SV Academy cash), NYC + PhD Alumni Referral + Woodford/Ng/NY Fed returns Columbia to #1.",
         "deferral_compatibility": "YES — Explicitly grants 1-2 semester deferral! Start SV Academy SDR this winter/spring -> defer Fall 2027 to Summer/Fall 2028 (or spring transfer) with cash cushion."
       },
       {
+        "rank": 5,
+        "school": "NYU CAS / Courant Economics-Mathematics (5th Active App — Aid-Dependent; Brown & MIT Excluded)",
+        "aid_guarantee": "NYU CAS transfer aid is limited/non-guaranteed (rare full rides); enroll only if external scholarships (JKC) + SV Academy SDR savings or targeted grant make net cost manageable. (Brown RUE excluded: although Mar 1 deadline >= Mar 1, RUE is need-aware for transfers & Brown A.B. is NOT higher odds than NYU Courant/Sargent for direct-to-Stanford Econ Ph.D. without a predoc; MIT excluded due to Calc II/III + 4 STEM lab pre-transfer wall.)",
+        "why_best_full_ride": "Academic PhD firepower only: direct access to Courant MATH-GA graduate analysis/probability + NYU GSAS ECON-GA courses + Sargent / Ludvigson / Caplin / Ray.",
+        "deferral_compatibility": "Confirm post-admission deferral with NYU CAS Transfer Admissions."
+      },
+      {
         "rank": 6,
-        "school": "Other Full-Ride Notes (MIT Excluded Unless Calc II/III + 4 Lab Sciences Taken First | Stanford / Amherst / UChicago)",
-        "aid_guarantee": "MIT Transfer REQUIRES Multivariable Calc + 2x Calc Physics + Chem + Bio pre-transfer -> INELIGIBLE on Calc I + Campus AABA alone unless you take 4 STEM lab courses + Calc II/III at CC first! Meanwhile Stanford (~1% admit, 100% need met), Amherst (need-blind, 100% loan-free), and UChicago (loan-free <$60k) have no rigid pre-transfer STEM-lab wall for A.B. Econ.",
-        "why_best_full_ride": "Keep focus on Yale EWSP (#1 Full Ride), Princeton (#2), Brown RUE A.B. (#3), Cornell Dyson (#4 — Calc I + Stats + Micro/Macro explicitly satisfied by Campus AABA!), plus Columbia GS (if funded/SDR-bridged).",
-        "deferral_compatibility": "Vary by institution; prioritize Stanford / MIT / Brown RUE / Amherst if adding slots."
+        "school": "Excluded Full-Ride Audit Note (Brown RUE, MIT, Stanford, Amherst, UChicago)",
+        "aid_guarantee": "Strict 5-School Scope Locked (Yale EWSP, Princeton, Cornell, Columbia GS, NYU CAS): Brown RUE (Mar 1 separate portal; lower/equal direct-to-Stanford w/o predoc vs NYU) excluded per user decision rule; MIT excluded (requires Multivariable Calc + 2x Physics + Chem + Bio pre-transfer).",
+        "why_best_full_ride": "Concentrate 100% execution on the 5 active transfer applications (Yale EWSP #1 Full Ride, Princeton #2 Full Ride, Cornell #3 Full Ride, NYU #4 Courant/PhD Firepower, Columbia GS #5 If Funded/Bridged).",
+        "deferral_compatibility": "N/A — Strict 5-school target list."
       }
     ]
   },
@@ -57,7 +57,7 @@
       "actions": [
         "Dec 2026: Start SV Academy SDR training Monday (2 wks M-F) -> target Meta / Apple / NVIDIA SDR interviews in January ($2,500/mo + comm for 3 mo, then $70-$90k + comm).",
         "Jan–Feb 2027: Reconnect with Apple Columbia PhD Alumni colleague -> ask for warm intro to Columbia GS admissions advisor + Econ grad students; apply Jack Kent Cooke Undergraduate Transfer Scholarship + external transfer scholarships.",
-        "Mar 1 – May 15, 2027: Submit Fall 2027 transfer apps (Princeton Mar 1, Yale EWSP Mar 1, Cornell Mar 15, NYU Apr 1, Columbia GS Mar 1/May 15 + optional Brown RUE / MIT / Stanford)."
+        "Mar 1 – May 15, 2027: Submit Fall 2027 transfer apps across your strict 5-school target list (Princeton Mar 1, Yale EWSP Mar 1, Cornell Mar 15, NYU Apr 1, Columbia GS Mar 1/May 15)."
       ]
     },
     {
@@ -163,7 +163,7 @@
     },
     {
       "id": "NET-07",
-      "horizon": "Horizon 1: Full-Ride #1 Yale EWSP / #2 Princeton / #3 Brown / #4 Cornell",
+      "horizon": "Horizon 1: Full-Ride #1 Yale EWSP / #2 Princeton / #3 Cornell Dyson + NYU Courant",
       "name": "Prof. Isaiah Andrews, Prof. Paul Goldsmith-Pinkham & Prof. Yusuke Narita",
       "role_org": "Yale University Economics / Cowles Foundation / Tobin Center (#1 Full-Ride Pick)",
       "when": "May–Summer 2027 (If Yale EWSP 100%-Need Loan-Free Offer Wins) -> Term 1 Yale",
@@ -173,7 +173,7 @@
     },
     {
       "id": "NET-08",
-      "horizon": "Horizon 1: Full-Ride #1 Yale EWSP / #2 Princeton / #3 Brown / #4 Cornell",
+      "horizon": "Horizon 1: Full-Ride #1 Yale EWSP / #2 Princeton / #3 Cornell Dyson + NYU Courant",
       "name": "Prof. Markus Brunnermeier, Prof. Nobuhiro Kiyotaki & Prof. Mikkel Plagborg-Møller",
       "role_org": "Princeton University Economics & Bendheim Center for Finance (#2 Full-Ride Pick)",
       "when": "Summer 2027 (Upon Transfer Decision) -> Junior Independent Work (JP)",
@@ -183,12 +183,12 @@
     },
     {
       "id": "NET-09",
-      "horizon": "Horizon 1: Full-Ride #1 Yale EWSP / #2 Princeton / #3 Brown / #4 Cornell",
-      "name": "Prof. Francesca Molinari, Prof. Jörg Stoye & Prof. Kaushik Basu (Cornell) / Brown RUE / NYU (Sargent & Ludvigson)",
-      "role_org": "Cornell Dyson/A&S & Einaudi Migrations | NYU C.V. Starr | Brown RUE",
+      "horizon": "Horizon 1: Full-Ride #1 Yale EWSP / #2 Princeton / #3 Cornell Dyson + NYU Courant",
+      "name": "Prof. Francesca Molinari, Prof. Jörg Stoye & Prof. Kaushik Basu (Cornell) + NYU Courant (Sargent & Ludvigson)",
+      "role_org": "Cornell Dyson/A&S & Einaudi Migrations (#3 Full-Ride) | NYU C.V. Starr & Courant (#4 PhD Track)",
       "when": "Spring–Summer 2027 (Admission/Aid Review)",
-      "why": "Molinari & Stoye (`ECON-011` Partial Identification) + Einaudi Migrations (`ECON-008`) provide deep econometric & refugee-policy mentorship; Brown RUE offers a 100% loan-free safety net for 6+ yr adult learners.",
-      "how": "Apply to Brown RUE by Spring deadline if adding one more zero-loan safety net; pitch Einaudi Undergraduate Migrations Scholars immediately upon Cornell admission.",
+      "why": "Molinari & Stoye (`ECON-011` Partial Identification) + Einaudi Migrations (`ECON-008`) provide deep econometric & refugee-policy mentorship; NYU Courant (MATH-GA) + Sargent/Ludvigson offer superior top-5 direct Econ Ph.D. math/macro firepower over Brown RUE (excluded).",
+      "how": "Apply to Cornell Dyson & NYU CAS by Spring deadlines; pitch Einaudi Undergraduate Migrations Scholars immediately upon Cornell admission or Courant placement upon NYU aid bridge.",
       "script": "Combining 7-year service mobility experience and bilingual AI research with partial-identification and refugee-matching models (`ECON-008`/`ECON-011`)."
     },
     {
